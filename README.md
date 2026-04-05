@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @GeraltMagic
-- 👀 I’m interested in mitre, cybersecurity, blueteam activities, cyberintelligence, threathunting, etc...
-- 🌱 Changing careers to become a Tier 1 SOC analyst
+- 👀 I’m interested in product management, AI/ML, OSINT, cybersecurity, platform engineering, etc...
+- 🌱 Product Manager
 - 💞️ I’m looking to collaborate on Discord, Slack, Github
 - 📫 How to reach me Discord, Slack, Github. (*Send me a note if you'd like to connect)
 
